@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blueanim",
+  "version": "${version}",
+  "name": "Blue Anim Cutscene",
+  "description": "Press G to play a cinematic cutscene starring your own Minecraft skin, with synced audio and a dialogue panel.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.blueanim.client.BlueAnimClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

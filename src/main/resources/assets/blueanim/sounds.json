@@ -1,0 +1,8 @@
+{
+  "cutscene": {
+    "category": "master",
+    "sounds": [
+      { "name": "blueanim:cutscene", "stream": true }
+    ]
+  }
+}
